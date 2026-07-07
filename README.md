@@ -14,14 +14,16 @@ In this way, digital tools prove useful for exploring large corpora, isolating r
 ### Corpus
 
 PERIODICALS:  
-- La donna (1905-1916) > Emeroteca Roma (1906-1910, 1913-1914, 1916) > NB digitised as single pages
-- La Lettura (1901-1916) > Digiteca Braidense > downloaded 1901-1916 > NB digitised as double pages
+- La donna (1906-1910, 1913-1914, 1916) > NB digitised as single pages
+- La Lettura (1901-1916) > NB digitised as double pages
+- Bianco, rosso e verde (1915-1916) > NB digitised as double pages
+- Il corriere dei piccoli (1909-1916) > NB digitised as single pages
+- La grande illustrazione (1914-1915) > NB digitised as double pages
+- Lettura sportiva (1912) > NB digitised as double pages
+
 - L'illustrazione italiana (start-1916) > BiASA (don't know how to download from there)
 - L'Esposizione di Torino (1911) > Turin 1911 Project (don't know how to download from there)
 - Adolescenza (start-1916) > still to be digitised
-- Bianco, rosso e verde (1915-1916) > NB digitised as double pages
-- Il corriere dei piccoli (1909-1916) > NB digitised as single pages
-- La grande illustrazione (1914)
   
 ### TODO
 
