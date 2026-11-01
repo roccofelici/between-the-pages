@@ -3,8 +3,6 @@
 Evaluate the automatic page segmentation (YOLO pipeline) against the manual
 Label Studio annotations of the class "Image".
 
-What it does
-------------
 1. Reads the Label Studio JSON export (rectangles in % of the image size) and
    converts them to pixel boxes using the real size of each jpg in --image-dir.
 2. Runs your segmentation script (get_masks) on every annotated page
@@ -64,10 +62,7 @@ HASH_PREFIX = re.compile(
 )  # Label Studio prefixes uploads with "<8 hex>-"
 IMAGE_EXTS = (".jpg", ".jpeg", ".png")
 
-
-# --------------------------------------------------------------------------- #
 # helpers
-# --------------------------------------------------------------------------- #
 def _div(a, b):
     return float(a) / float(b) if b else float("nan")
 
@@ -77,9 +72,7 @@ def _nanmean(values):
     return float(np.mean(vals)) if vals else float("nan")
 
 
-# --------------------------------------------------------------------------- #
 # ground truth
-# --------------------------------------------------------------------------- #
 def load_ground_truth(json_path):
     """Return {page_stem: {'boxes_pct': [[x, y, w, h], ...], 'orig_size': (w, h), 'task_id': id}}.
 
@@ -147,9 +140,7 @@ def boxes_to_mask(boxes, shape):
     return mask
 
 
-# --------------------------------------------------------------------------- #
 # object-level metrics
-# --------------------------------------------------------------------------- #
 def iou_matrix(a, b):
     a, b = np.asarray(a, float).reshape(-1, 4), np.asarray(b, float).reshape(
         -1, 4
@@ -198,9 +189,7 @@ def detection_metrics(tp, fp, fn):
     }
 
 
-# --------------------------------------------------------------------------- #
 # pixel-level metrics
-# --------------------------------------------------------------------------- #
 def pixel_counts(gt_mask, pred_mask):
     tp = int(np.logical_and(gt_mask, pred_mask).sum())
     fp = int(np.logical_and(~gt_mask, pred_mask).sum())
@@ -220,9 +209,7 @@ def pixel_metrics(tp, fp, fn, tn):
     }
 
 
-# --------------------------------------------------------------------------- #
 # segmenter (wraps the reference script)
-# --------------------------------------------------------------------------- #
 class Segmenter:
     def __init__(
         self,
@@ -300,9 +287,7 @@ class Segmenter:
         return boxes, np.asarray(res["masks"][IMAGE_CLASS_ID]).astype(bool)
 
 
-# --------------------------------------------------------------------------- #
 # visualisation
-# --------------------------------------------------------------------------- #
 def save_overlay(img, gt_boxes, pred_boxes, pred_mask, path, max_side=1600):
     vis = img.copy()
     if pred_mask.any():
@@ -321,9 +306,7 @@ def save_overlay(img, gt_boxes, pred_boxes, pred_mask, path, max_side=1600):
     cv2.imwrite(str(path), vis)
 
 
-# --------------------------------------------------------------------------- #
 # main
-# --------------------------------------------------------------------------- #
 def build_parser():
     p = argparse.ArgumentParser(
         description=__doc__,
