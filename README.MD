@@ -2,7 +2,8 @@
 
 M. Pizzagalli<sup>†</sup>, R. Felici<sup>†</sup>
 
-<sup>†</sup> Università della Svizzera italiana (USI), Lugano, 6900, Switzerland
+<sup>†</sup> Università della Svizzera italiana (USI), Lugano, 6900,
+Switzerland
 
 <!-- TODO: add here the link of arxiv-->
 <p align="center">
@@ -13,8 +14,8 @@ M. Pizzagalli<sup>†</sup>, R. Felici<sup>†</sup>
 
 [![rws](assets/templates.png)](assets/templates.png)
 
-
 ---
+
 <div style="text-align: justify"> 
 The study of illustrated magazines encounters numerous problems when
 it comes to early twentieth-century periodicals. The main one is the
@@ -54,17 +55,22 @@ where close reading analysis should be directed.
 </div>
 
 ### Periodicals
+
 ---
+
 1. La donna (1906-1910, 1913-1914, 1916) > N.B. digitised as single
    pages
 2. La Lettura (1901-1916)
 3. Bianco, rosso e verde (1915-1916)
-4. Il corriere dei piccoli (1909-1916) > N.B. digitised as single pages
+4. Il corriere dei piccoli (1909-1916) > N.B. digitised as single
+   pages
 5. La grande illustrazione (1914-1915)
 6. ⁠Lettura sportiva (1912)
 
 ### Setup
+
 ---
+
 Create a virtual environment and install dependencies.
 
 Using `uv`:
@@ -87,7 +93,9 @@ Remember to add models/ and data/ to your gitignore especially for
 large dataset of use [lfs](https://git-lfs.com/).
 
 ### Instructions
+
 ---
+
 #### Test YOLO model's API connection
 
 Run the following command
@@ -123,10 +131,9 @@ python scripts/aggregate.py data/GrIll_1914_feb,mag_PNGdoublepage_segmentation_r
 - replicate exploratory analysis of the paper: eda.ipynb
 - template matching: search\_\*.ipynb
 
-
 ## Citation
 
-If you use **PhRAG** or this code, please cite the paper:
+If you use this code, please cite the paper:
 
 ```bibtex
 @article{
@@ -143,4 +150,3 @@ If you use **PhRAG** or this code, please cite the paper:
 
 - Rocco Felici, rocco.felici@usi.ch
 - Marta Pizzagalli, marta.pizzagalli@usi.ch
-
