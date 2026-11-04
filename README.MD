@@ -1,9 +1,5 @@
 ### Large-scale study of text-image layout in twentieth-century periodicals – as a reaction to the absence of archival documents
 
-M. Pizzagalli<sup>†</sup>, R. Felici<sup>†</sup>
-
-<sup>†</sup> Università della Svizzera italiana (USI), Lugano 6900,
-Switzerland
 
 <!-- TODO: add here the link of arxiv-->
 <p align="center">
@@ -115,13 +111,3 @@ If you use this code, please cite the paper:
 
 }
 ```
-
-### Contact
-
-- Lead contact: rocco.felici@usi.ch
-- Issues and questions: please open a GitHub issue.
-
-### Maintainers
-
-- Rocco Felici, rocco.felici@usi.ch
-- Marta Pizzagalli, marta.pizzagalli@usi.ch
