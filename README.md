@@ -5,11 +5,10 @@ M. Pizzagalli<sup>†</sup>, R. Felici<sup>†</sup>
 <sup>†</sup> Università della Svizzera italiana (USI), Lugano 6900,
 Switzerland
 
-<!-- TODO: add here the link of arxiv-->
 <p align="center">
   <a href="#citation"><img alt="Cite this" src="https://img.shields.io/badge/Cite-this-green"></a>
   <a href="#setup"><img alt="Python" src="https://img.shields.io/badge/Python-3.10%2B-blue"></a>
-  <a href=""><img alt="arXiv" src="https://img.shields.io/badge/Paper-arXiv-b31b1b?logo=arxiv"></a>
+  <a href="https://www.cambridge.org/core/services/aop-cambridge-core/content/view/26822C6B4E0AED243101AC0965537C06/S2977815826100578a.pdf/div-class-title-large-scale-study-of-text-image-layout-in-twentieth-century-periodicals-as-a-reaction-to-the-absence-of-archival-documents-div.pdf"><img alt="Paper: Cambridge University Press &amp; Assessment" src="https://img.shields.io/badge/Paper-Cambridge%20University%20Press%20%26%20Assessment-b31b1b"></a>
 </p>
 
 <p align="center">
