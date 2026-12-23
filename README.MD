@@ -111,9 +111,7 @@ python scripts/aggregate.py data/GrIll_1914_feb,mag_PNGdoublepage_segmentation_r
 If you use this code, please cite the paper:
 
 ```bibtex
-@article{
-
-}
+@article{Pizzagalli_Felici_2026, title={Large-scale study of text-image layout in twentieth-century periodicals – as a reaction to the absence of archival documents}, DOI={10.1017/chr.2026.10057}, journal={Computational Humanities Research}, author={Pizzagalli, Marta and Felici, Rocco}, year={2026}, pages={1–13}}
 ```
 
 ### Contact
